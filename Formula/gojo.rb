@@ -1,8 +1,8 @@
 class Gojo < Formula
   desc "Declarative agent-workspace CLI with a local MCP gateway"
   homepage "https://github.com/gouravb20/gojo"
-  url "https://github.com/gouravb20/gojo/archive/refs/tags/v0.15.1.tar.gz"
-  sha256 "670e3ffc9fbb47491c6cda7496cc7dd63881f5c1f778901fdc039fb85d21277c"
+  url "https://github.com/gouravb20/gojo/archive/refs/tags/v0.15.2.tar.gz"
+  sha256 "20f95a395df68eb0b448b3bd39db9503171d06a9f670b14baf4001c323387470"
   license "MIT"
 
   depends_on "node"
